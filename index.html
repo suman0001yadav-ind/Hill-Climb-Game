@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Hill Climb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="hud">
+    <span class="pill" id="dist">0 m</span>
+    <span class="pill" id="coins">🪙 0</span>
+    <div id="fuelwrap"><div id="fuel"></div></div>
+    <span class="pill" id="best">Best 0</span>
+  </div>
+  <div id="pad">
+    <div id="bBrake">BRAKE</div>
+    <div id="bGas">GAS</div>
+  </div>
+  <div id="ov">
+    <div class="box">
+      <h1>🚙 Hill Climb</h1>
+      <p id="msg">Drive as far as you can. Collect coins and fuel, and don’t land on your head!</p>
+      <p>→ / D = gas &nbsp; ← / A = brake<br>In the air, gas and brake tilt the car.</p>
+      <button id="go">Play</button>
+      <p class="face-label">Custom driver face: <input type="file" id="face" accept="image/*"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
